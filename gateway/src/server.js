@@ -10,9 +10,10 @@ import { ApolloGateway, IntrospectAndCompose, RemoteGraphQLDataSource } from '@a
 dotenv.config({path:fileURLToPath(new URL('../../.env', import.meta.url))});
 const port=Number(process.env.GATEWAY_PORT||4000);
 const origin=process.env.SHELL_ORIGIN||'http://localhost:3000';
-const authUrl=process.env.AUTH_URL||'http://127.0.0.1:4001/graphql';
-const projectsUrl=process.env.PROJECTS_URL||'http://127.0.0.1:4002/graphql';
-const reviewsUrl=process.env.REVIEWS_URL||'http://127.0.0.1:4003/graphql';
+const graphqlUrl=value=>value.trim().replace(/\/+$/,'').replace(/\/graphql$/,'')+'/graphql';
+const authUrl=graphqlUrl(process.env.AUTH_URL||'http://127.0.0.1:4001');
+const projectsUrl=graphqlUrl(process.env.PROJECTS_URL||'http://127.0.0.1:4002');
+const reviewsUrl=graphqlUrl(process.env.REVIEWS_URL||'http://127.0.0.1:4003');
 
 class SessionForwardingDataSource extends RemoteGraphQLDataSource {
   willSendRequest({request,context}) {
