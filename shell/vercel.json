@@ -1,1 +1,1 @@
-{"rewrites":[{"source":"/graphql","destination":"https://YOUR-GATEWAY.onrender.com/graphql"}]}
+{"rewrites":[{"source":"/graphql","destination":"https://devpilot-gateway.onrender.com/graphql"}]}
