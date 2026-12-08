@@ -1,0 +1,5 @@
+{
+ "name":"@devpilot/ai-review-app","version":"1.0.0","private":true,"type":"module",
+ "scripts":{"dev":"vite --host 127.0.0.1 --port 3002 --strictPort","build":"vite build","preview":"vite preview --host 127.0.0.1 --port 3002 --strictPort"},
+ "dependencies":{"@apollo/client":"4.3.2","graphql":"16.14.2","react":"19.3.0","react-dom":"19.3.0","rxjs":"7.8.2"}
+}

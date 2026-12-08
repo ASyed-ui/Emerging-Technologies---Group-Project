@@ -1,0 +1,36 @@
+{
+  "name": "devpilotteam-comp308project",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "gateway",
+    "auth-service",
+    "projects-service",
+    "review-service",
+    "shell",
+    "projects-app",
+    "ai-review-app"
+  ],
+  "scripts": {
+    "dev": "node scripts/start.mjs",
+    "dev:api": "node scripts/start.mjs --api-only",
+    "dev:shell": "npm run dev -w @devpilot/shell",
+    "build:remotes": "npm run build -w @devpilot/projects-app && npm run build -w @devpilot/ai-review-app",
+    "build:frontends": "npm run build:remotes && npm run build -w @devpilot/shell",
+    "test": "node --test tests/structure.test.mjs tests/review.engine.test.mjs",
+    "test:integration": "node --test tests/integration.live.test.mjs",
+    "check": "npm run test && npm run build:frontends",
+    "seed": "node scripts/seed.mjs"
+  },
+  "devDependencies": {
+    "@module-federation/vite": "1.22.1",
+    "@vitejs/plugin-react": "5.2.0",
+    "vite": "7.3.7",
+    "tailwindcss": "4.1.18",
+    "@tailwindcss/vite": "4.1.18"
+  }
+}

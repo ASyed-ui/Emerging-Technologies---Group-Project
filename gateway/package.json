@@ -1,0 +1,5 @@
+{
+ "name":"@devpilot/gateway","version":"1.0.0","private":true,"type":"module",
+ "scripts":{"start":"node src/server.js","dev":"node --watch src/server.js"},
+ "dependencies":{"@apollo/gateway":"2.14.4","@apollo/server":"5.5.1","@as-integrations/express5":"1.1.2","cors":"2.8.6","dotenv":"16.6.1","express":"5.2.1","graphql":"16.14.2"}
+}

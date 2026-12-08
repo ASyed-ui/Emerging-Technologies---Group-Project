@@ -1,0 +1,5 @@
+{
+  "name":"@devpilot/review-service","version":"1.0.0","private":true,"type":"module",
+  "scripts":{"start":"node src/server.js","dev":"node --watch src/server.js"},
+  "dependencies":{"@apollo/server":"5.5.1","@apollo/subgraph":"2.15.1","@as-integrations/express5":"1.1.2","connect-mongo":"5.1.0","dotenv":"16.6.1","express":"5.2.1","express-session":"1.19.0","graphql":"16.14.2","graphql-tag":"2.12.7","mongoose":"9.11.4"}
+}

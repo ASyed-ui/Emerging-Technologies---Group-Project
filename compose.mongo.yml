@@ -1,0 +1,11 @@
+services:
+  mongo:
+    image: mongo:8.0
+    container_name: devpilot-lab3-mongo
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:27017:27017"
+    volumes:
+      - devpilot_mongo_data:/data/db
+volumes:
+  devpilot_mongo_data:

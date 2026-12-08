@@ -1,0 +1,5 @@
+.pj-edit-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.pj-edit-actions button{cursor:pointer;border:1px solid #6672a1;border-radius:8px;background:#27324c;color:#e9eefc;padding:8px 12px;font-size:12px}
+.pj-edit-actions button:disabled{opacity:.5;cursor:not-allowed}
+.pj-edit-actions button.pj-primary{background:#6d5bca;color:#fff}
+.pj-form select{width:100%;background:#101a2d;border:1px solid #465777;border-radius:8px;padding:10px;color:#eff4ff}

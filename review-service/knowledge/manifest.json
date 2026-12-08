@@ -1,0 +1,8 @@
+[
+  {"id":"SEC-01","title":"Secure API and Session Rules","file":"security.md","sourceUrl":"https://owasp.org/www-project-top-ten/"},
+  {"id":"GQL-01","title":"GraphQL Resolver Guidelines","file":"graphql.md","sourceUrl":"https://www.apollographql.com/docs/apollo-server/data/resolvers"},
+  {"id":"DB-01","title":"MongoDB Data Integrity","file":"database.md","sourceUrl":"https://www.mongodb.com/docs/manual/core/data-modeling-introduction/"},
+  {"id":"UI-01","title":"React Interface and Accessibility","file":"frontend.md","sourceUrl":"https://react.dev/learn"},
+  {"id":"ARCH-01","title":"DevPilot Architecture Decisions","file":"architecture.md","sourceUrl":"internal://devpilot/architecture"},
+  {"id":"TEST-01","title":"Engineering Test Practices","file":"testing.md","sourceUrl":"internal://devpilot/testing"}
+]
